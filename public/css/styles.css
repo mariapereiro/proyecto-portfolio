@@ -627,7 +627,7 @@ progress {
   color: #6c757d;
 }
 
-.container,
+/*.container,
 .container-fluid,
 .container-xxl,
 .container-xl,
@@ -641,7 +641,13 @@ progress {
   padding-left: calc(var(--bs-gutter-x) * 0.5);
   margin-right: auto;
   margin-left: auto;
+  background-color:rgb(236, 118, 118);
+  color: black;
 }
+h1,h2,h3,h4,h5,h6{
+  color: white;
+}
+*/
 
 @media (min-width: 576px) {
   .container-sm, .container {
@@ -10971,3 +10977,47 @@ section.resume-section .resume-section-content {
     padding-bottom: 5rem;
   }
 }
+
+
+/*****************************************/
+/* === FORZAR FONDO DEGRADADO Y ESTILO CONTINUO === */
+html, body {
+  min-height: 100%;
+  background-color: #2b0c19 !important; /* Color de respaldo */
+  background-image: linear-gradient(135deg, #1a0912 0%, #5c0f24 50%, #9d0b3e 100%) !important;
+  background-attachment: fixed !important;
+  background-size: cover !important;
+}
+
+.container,
+.container-fluid {
+  background-color: transparent !important;
+}
+
+section.resume-section {
+  /* Fondo blanco al 78% de opacidad (puedes bajarlo a 0.65 si lo quieres más transparente) */
+  background-color: rgba(255, 255, 255, 0.88) !important;
+  
+  /* Efecto cristal esmerilado que difumina el degradado de atrás */
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important; /* Compatibilidad con Safari */
+  
+  /* Borde sutil para simular el canto del cristal */
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  
+  border-radius: 16px !important;
+  margin: 2rem auto !important;
+  padding: 2.5rem !important;
+  max-width: 65rem !important;
+  min-height: auto !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #212529 !important;
+}
+
+hr {
+  display: none !important;
+}
+
