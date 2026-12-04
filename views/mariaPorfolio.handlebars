@@ -4,70 +4,67 @@
   <!-- About-->
   <section class="resume-section" id="about">
     <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-        src="../img/maria.png" alt="..." /></span>
+        src={{maria.url_foto}} alt="..." /></span>
 
     <div class="resume-section-content">
       <h1 class="mb-0">
-        MARIA
-        <span class="text-primary">PEREIRÓ GONZÁLEZ</span>
+        {{maria.nombre}}
+        <span class="text-primary">{{maria.apellidos}}</span>
       </h1>
       <div class="subheading mb-5">
-        Madrid <br>
-        <a href="mailto:pereirogonzalezmaria@email.com">pereirogonzalezmaria@email.com</a>
+        {{maria.localidad}} <br>
+        <a href="mailto:pereirogonzalezmaria@email.com">{{maria.email}}</a>
       </div>
-      <p class="lead mb-5">Estudiante de <strong>segundo año de Desarrollo de Aplicaciones Web </strong>con formación
-        previa cómo técnica Superior en <strong>Administración de Sistemas Informáticos en Red</strong>.
+      <p class="lead mb-5">{{maria.resumen_profesional_p1}} <strong>{{maria.resumen_profesional_p1_1}}</strong>{{maria.resumen_profesiona_p1_2}}
+       <strong>{{maria.resumen_profesional_p1_3}}</strong>.
         <br><br>
-        Tengo un interés <strong>especial por la IA</strong> para saber utilizarla como herramienta para optimizar y
-        mejorar cada día en mi trabajo. Además tengo <strong>interés</strong> por la programación especialmente en el
-        <strong>backend</strong>.
+        {{maria.resumen_profesional_p2}}<strong>{{maria.resumen_profesional_p2_1}}</strong> {{maria.resumen_profesional_p2_2}}
+        <strong>{{maria.resumen_profesiona_p2_3}}</strong> {{maria.resumen_profesiona_p2_4}}
+        <strong>{{maria.resumen_profesiona_p2_5}}</strong>.
         <br><br>
-        Soy una persona trabajadora, organizada y comprometida con mi trabajo. Tengo facilidad para el trabajo en equipo
-        ya que me gusta escuchar las ideas de los demás y aprender otros puntos de vista, también me gusta ayudar y
-        proponer
-        ideas a la hora de trabajar.
+        {{maria.resumen_profesional_p3}}
       </p>
       <div class="social-icons">
-        <a class="social-icon" href="https://www.linkedin.com/in/maria-pereiro-gonzalez/" target="_blank"><i
+        <a class="social-icon" href={{maria.url_linkedin}} target="_blank"><i
             class="fab fa-linkedin-in"></i></a>
-        <a class="social-icon" href="https://github.com/mariapereiro" target="_blank"><i class="fab fa-github"></i></a>
+        <a class="social-icon" href={{maria.url_gitHub}} target="_blank"><i class="fab fa-github"></i></a>
       </div>
     </div>
   </section>
 
   <section class="resume-section" id="educacion">
     <div class="resume-section-content">
-      <h2 class="mb-5">Formación educativa</h2>
+      <h2 class="mb-5">{{secciones.educacion}}</h2>
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
         <div class="flex-grow-1">
-          <h3 class="mb-0">CICLO SUPERIOR DE DESARROLLO DE APLICACIONES WEB</h3>
-          <div class="subheading mb-3">Instituto Nebrija de Formación Profesional</div>
-          <div>Madrid, España</div>
+          <h3 class="mb-0">{{maria.titulo_educacion1}}</h3>
+          <div class="subheading mb-3">{{maria.institucion_educacion1}}</div>
+          <div>{{maria.localidad_educacion1}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">Septiembre 2025 - Actualmente</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_inicio_fin1}}</span></div>
       </div>
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
         <div class="flex-grow-1">
-          <h3 class="mb-0">ADMINISTRACIÓN DE SISTEMAS INFORMÁTICOS EN RED</h3>
-          <div class="subheading mb-3">Salesianos Atocha</div>
-          <div>Madrid, España</div>
+          <h3 class="mb-0">{{maria.titulo_educacion2}}</h3>
+          <div class="subheading mb-3">{{maria.institucion_educacion2}}</div>
+          <div>{{maria.localidad_educacion2}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">Septiembre 23 - Junio 25</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_inicio_fin2}}</span></div>
       </div>
 
       <br>
       <div class="d-flex flex-column flex-md-row justify-content-between">
         <div class="flex-grow-1">
-          <h3 class="mb-0">BACHILLERATO EN CIENCIAS SOCIALES</h3>
-          <div class="subheading mb-3"> Colegio Virgen del Carmen</div>
-          <div>Toledo, España</div>
+          <h3 class="mb-0">{{maria.titulo_educacion3}}</h3>
+          <div class="subheading mb-3">{{maria.institucion_educacion3}}</div>
+          <div>{{maria.localidad_educacion3}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">Septiembre 2021 - Junio 2023</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_inicio_fin3}}</span></div>
       </div>
     </div>
   </section>
@@ -76,70 +73,70 @@
   <!-- Education-->
   <section class="resume-section" id="experiencia">
     <div class="resume-section-content">
-      <h2 class="mb-5">Experiencia laboral</h2>
+      <h2 class="mb-5">{{secciones.experiencia_laboral}}</h2>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Gestora de contenidos web</h3>
-        <div class="subheading mb-3">Madrid, España</div>
+        <h3 class="mb-0">{{maria.puesto_experiencia_laboral}}</h3>
+        <div class="subheading mb-3">{{maria.ubicacion_experiencia_laboral}}</div>
         <ul>
-          <li>Redacción y publicación de noticias y artículos para el <wbr></wbr>blog</li>
-          <li>Revisión y optimización de la página web del contenido en diferentes navegadores y dispositivos</li>
+          <li>{{maria.tareas_experiencia_laboral1}}</li>
+          <li>{{maria.tareas_experiencia_laboral2}}</li>
 
         </ul>
       </div>
-      <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
+      <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_experiencia_laboral}}</span></div>
 
   </section>
 
   <section class="resume-section" id="certificaciones">
     <div class="resume-section-content">
-      <h2 class="mb-5">CERTIFICACIONES</h2>
+      <h2 class="mb-5">{{secciones.certificaciones}}</h2>
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
         <div class="flex-grow-1">
-          <h3 class="mb-0">FUNDAMENTOS DE PYTHON 1</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>30 horas</div>
+          <h3 class="mb-0">{{maria.nombre_certificaciones1}}</h3>
+          <div class="subheading mb-3">{{maria.empresa_certificaciones1}}</div>
+          <div>{{maria.horas_certificaciones1}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">2026</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_certificaciones1}}</span></div>
       </div>
 
       <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
         <div class="flex-grow-1">
-          <h3 class="mb-0">INTRODUCCION A LA CIBERSEGURIDAD</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>6 horas</div>
+          <h3 class="mb-0">{{maria.nombre_certificaciones2}}</h3>
+          <div class="subheading mb-3">{{maria.empresa_certificaciones2}}</div>
+          <div>{{maria.horas_certificaciones2}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">2026</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_certificaciones2}}</span></div>
       </div>
 
       <div class="d-flex flex-column flex-md-row justify-content-between">
         <div class="flex-grow-1">
-          <h3 class="mb-0">CCNA: REDES EMPRESARIALES, SEGURIDAD Y AUTOMATIZACIÓN</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>70 horas</div>
+          <h3 class="mb-0">{{maria.nombre_certificaciones3}}</h3>
+          <div class="subheading mb-3">{{maria.empresa_certificaciones3}}</div>
+          <div>{{maria.horas_certificaciones3}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_certificaciones3}}</span></div>
       </div>
       <br><br>
       <div class="d-flex flex-column flex-md-row justify-content-between">
         <div class="flex-grow-1">
-          <h3 class="mb-0">DATABASE DESIGN AND PROGRAMMING WITH MYSQL</h3>
-          <div class="subheading mb-3">Oracle Academy</div>
+          <h3 class="mb-0">{{maria.nombre_certificaciones4}}</h3>
+          <div class="subheading mb-3">{{maria.empresa_certificaciones4}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_certificaciones4}}</span></div>
       </div>
       <br><br>
       <div class="d-flex flex-column flex-md-row justify-content-between">
         <div class="flex-grow-1">
-          <h3 class="mb-0">CCNAV7: INTRODUCTION TO NETWORKS</h3>
-          <div class="subheading mb-3">Cisco</div>
+          <h3 class="mb-0">{{maria.nombre_certificaciones5}}</h3>
+          <div class="subheading mb-3">{{maria.empresa_certificaciones5}}</div>
 
         </div>
-        <div class="flex-shrink-0"><span class="text-primary">2024</span></div>
+        <div class="flex-shrink-0"><span class="text-primary">{{maria.fecha_certificaciones5}}</span></div>
       </div>
     </div>
   </section>
@@ -148,19 +145,19 @@
   <!-- Interests-->
   <section class="resume-section" id="habilidades">
     <div class="resume-section-content">
-      <h2 class="mb-5">Habilidades</h2>
+      <h2 class="mb-5">{{secciones.habilidades}}</h2>
       <div class="flex-grow-1">
 
         <ul>
-          <li>Autodidacta</li>
-          <li>Flexibilidad</li>
-          <li>Trabajo en equipo</li>
-          <li>Fuerte compromiso</li>
-          <li>Confiable</li>
-          <li>Organizada</li>
-          <li>Puntual</li>
-          <li>Trabajadora</li>
-          <li>Interés por una mejora continua</li>
+          <li>{{maria.nombre_habilidad1}}</li>
+          <li>{{maria.nombre_habilidad2}}</li>
+          <li>{{maria.nombre_habilidad3}}</li>
+          <li>{{maria.nombre_habilidad4}}</li>
+          <li>{{maria.nombre_habilidad5}}</li>
+          <li>{{maria.nombre_habilidad6}}</li>
+          <li>{{maria.nombre_habilidad7}}</li>
+          <li>{{maria.nombre_habilidad8}}</li>
+          <li>{{maria.nombre_habilidad9}} </li>
         </ul>
       </div>
   </section>
@@ -169,28 +166,27 @@
   <!-- Awards-->
   <section class="resume-section" id="idiomas">
     <div class="resume-section-content">
-      <h2 class="mb-5">Idiomas</h2>
+      <h2 class="mb-5">{{secciones.idiomas}}</h2>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Español</h3>
-        <div class="subheading mb-3">Lengua materna</div>
+        <h3 class="mb-0">{{maria.nombre_idioma1}}</h3>
+        <div class="subheading mb-3">{{maria.nivel_idioma1}}</div>
       </div>
 
       <div class="flex-grow-1">
-        <h3 class="mb-0">Inglés</h3>
-        <div class="subheading mb-3">Nivel intermedio</div>
+        <h3 class="mb-0">{{maria.nombre_idioma2}}</h3>
+        <div class="subheading mb-3">{{maria.nivel_idioma2}}</div>
       </div>
   </section>
 
 
   <section class="resume-section" id="herramientas">
     <div class="resume-section-content">
-      <h2 class="mb-5">Herramientas y tecnologías</h2>
-      <h3 class="mb-0">Lenguajes y herramientas de programación</h3>
+      <h2 class="mb-5">{{secciones.herramientasTech}}</h2>
+      <h3 class="mb-0">{{maria.lenguaje_herramienta_tecnologica}}</h3>
       <ul class="list-inline dev-icons">
         <li class="list-inline-item"><i class="fab fa-html5"></i></li>
         <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
         <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
-        <li class="list-inline-item"><i class="fab fa-angular"></i></li>
         <li class="list-inline-item"><i class="fab fa-react"></i></li>
         <li class="list-inline-item"><i class="fab fa-node-js"></i></li>
         <li class="list-inline-item"><i class="fab fa-wordpress"></i></li>
@@ -199,45 +195,44 @@
         <li class="list-inline-item"><i class="fa-brands fa-java"></i></li>
       </ul>
       <div class="flex-grow-1">
-        <h3 class="mb-0">BACKEND Y FRONTED</h3>
-        <p>Java | JavaScript | HTML5 | CSS3 | Node.js | Express</p>
+        <h3 class="mb-0">{{maria.categoria_lenguaje_back_front}}</h3>
+        <p>{{maria.lenguajes1}}</p>
       </div>
       <br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">BASE DE DATOS</h3>
-        <p>MySQL | SQL</p>
+        <h3 class="mb-0">{{maria.categoria_lenguaje_bbdd}}</h3>
+        <p>{{maria.lenguaje_bbdd}}</p>
       </div>
       <br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">REDES</h3>
+        <h3 class="mb-0">{{maria.categoria_herramienta_redes}}</h3>
         <p>
-          Planificación y administración de redes | Configuración routers y switches | Implantación y administración de
-          servicios dered e Internet
+          {{maria.funciones1}}
         </p>
       </div>
       <br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">ADMINISTRACIÓN DE SISTEMAS OPERATIVOS</h3>
-        <p>Windows Server | Windows | Linux</p>
+        <h3 class="mb-0">{{maria.categoria_herramienta_admin_sistem}}</h3>
+        <p>{{maria.funciones2}}</p>
       </div>
       <br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">ENTORNOS DE DESARROLLO Y HERRAMIENTAS</h3>
-        <p> SpringToolSuite4 | Visual Studio Code | XAMPP | GitKraken | Cisco Packet Tracer</p>
+        <h3 class="mb-0">{{maria.categoria_herramienta_entornos}}</h3>
+        <p> {{maria.entornos}}</p>
       </div>
       <br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">DISEÑO</h3>
-        <p>Figma</p>
+        <h3 class="mb-0">{{maria.categoria_herramienta_disenio}}</h3>
+        <p>{{maria.entorno_diseño}}</p>
       </div>
     </div>
   </section>
 
   <section class="resume-section" id="proyectos">
     <div class="resume-section-content">
-      <h2 class="mb-5">PROYECTOS</h2>
+      <h2 class="mb-5">{{secciones.proyectos}}</h2>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Porfolio</h3>
+        <h3 class="mb-0">{{maria.titulo_porfolio}}</h3>
         <ul class="list-inline dev-icons">
           <img src="../img/handlebars.png" style="width: 100px;">
           <li class="list-inline-item"><i class="fab fa-html5"></i></li>
@@ -245,19 +240,13 @@
           <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
 
         </ul>
-        <p style="text-align: justify;">Proyecto de simulación de agencia/equipo freelance enfocado en construir una
-          presencia digital efectiva para atraer potenciales clientes. Se ha diseñado y desarrollado una aplicación web
-          completa que une la presentación comercial de servicios y trabajos con una base de datos estructurada para
-          gestionar la información.
+        <p style="text-align: justify;">{{maria.descripcion_porfolio}}
         <ul>
-          <li><strong>Backend y datos:</strong> Implementación de lógica de servidor en Node.js y conexión/gestión de
-            datos con MySQL/MariaDB.</li>
+          <li><strong>{{maria.titulo_funcion1_porfolio}}</strong> {{maria.funcion1_porfolio}}</li>
           <br>
-          <li><strong>Frontend:</strong> Renderizado de vistas dinámicas con express-handlebars y maquetación centrada
-            en la claridad de la propuesta del equipo.</li>
+          <li><strong>{{maria.titulo_funcion2_porfolio}}</strong> {{maria.funcion2_porfolio}}</li>
           <br>
-          <li><strong>Competencias clave:</strong> Resolución autónoma de problemas mediante documentación oficial,
-            organización del trabajo en equipo y traducción de objetivos de negocio/cliente a soluciones web.</li>
+          <li><strong>{{maria.titulo_funcion3_porfolio}}</strong> {{maria.funcion3_porfolio}}</li>
         </ul>
 
         </p>
@@ -269,27 +258,19 @@
       </div>
       <br><br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Juego 4 en raya</h3>
+        <h3 class="mb-0">{{maria.titulo_juego_cuatro}}</h3>
         <ul>
           <li class="list-inline-item " style="font-size: 4rem;"><i class="fa-brands fa-java"></i></li>
         </ul>
         <p>
-          Aplicación del clásico juego 4 en Raya desarrollada en grupo en Java, donde dos jugadores compiten en un
-          tablero de 6x7 turnos a turnos, eligiendo ficha, consultando reglas y guardando su progreso y ranking en una
-          base de datos.
+          {{maria.descripcion_juego_cuatro}}
 
         <ul>
-          <li><strong>Qué construimos:</strong> Toda la dinámica de partida (turnos aleatorios, caída de fichas por
-            gravedad, validación de jugadas y detección de victorias en horizontal, vertical y ambas diagonales o
-            empate), además de registro de jugadores, ranking y persistencia de resultados.</li>
+          <li><strong>{{maria.titulo_funcion1_juego_cuatro}}</strong> {{maria.funcion1_juego_cuatro}}</li>
           <br>
-          <li><strong>Cómo lo organizamos: </strong> Dividimos el código por responsabilidades (arranque y menús, lógica
-            del juego y tablero, datos de jugador, y acceso a base de datos mediante DAO y conexión reutilizable) para
-            mantener el proyecto ordenado y fácil de mantener entre todos.</li>
+          <li><strong>{{maria.titulo_funcion2_juego_cuatro}} </strong> {{maria.funcion2_juego_cuatro}}</li>
           <br>
-          <li><strong>Un reto que resolvimos:</strong> Investigamos cómo proteger las contraseñas en lugar de guardarlas
-            en texto plano; descartamos opciones débiles que vimos al principio y aplicamos SHA-256 analizando juntos
-            cómo funciona paso a paso.</li>
+          <li><strong>{{maria.titulo_funcion3_juego_cuatro}}</strong> {{maria.funcion3_juego_cuatro}}</li>
         </ul>
 
 
@@ -303,19 +284,15 @@
       </div>
       <br><br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Trivial</h3>
+        <h3 class="mb-0">{{maria.titulo_trivial}}</h3>
         <ul class="list-inline dev-icons">
           <li class="list-inline-item"><i class="fab fa-html5"></i></li>
           <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
           <li class="list-inline-item"><i class="fab fa-js-square"></i></li>
         </ul>
-        <p>Aplicación web de Trivial desarrollada en equipo con HTML, CSS y JavaScript, donde el usuario elige entre
-          seis categorías temáticas (Geografía, Historia, Arte, Ciencia y Naturaleza, Deportes y Entretenimiento) para
-          responder preguntas y sumar puntos hasta llegar a 100.
+        <p>{{maria.descripcion_trivial}}
         <ul>
-          <li><strong>Qué construimos:</strong> Un tablero de inicio con fichas de colores por categoría, pantallas de
-            preguntas cargadas de forma dinámica desde una API externa, mezcla aleatoria de las opciones de respuesta,
-            marcador de puntos guardado en el navegador y botón para reiniciar la partida.</li>
+          <li><strong>{{maria.titulo_funcion1_trivial}}</strong> {{maria.funcion1_trivial}}</li>
         </ul>
         </p>
         <div class="social-icons">
@@ -326,24 +303,17 @@
       </div>
       <br><br>
       <div class="flex-grow-1">
-        <h3 class="mb-0">Historia conversacional</h3>
+        <h3 class="mb-0">{{maria.titulo_historia}}</h3>
         <ul>
           <li class="list-inline-item " style="font-size: 4rem;"><i class="fa-brands fa-java"></i></li>
         </ul>
         <p style="text-align: justify;">
-          Primer proyecto que desarrollé en Java, trabajado en grupo, consistente en una historia interactiva por
-          consola donde el jugador toma decisiones que cambian el rumbo de la trama y supera distintos minijuegos para
-          avanzar.
+          {{maria.descripcion_historia}}
 
         <ul>
-          <li><strong>Qué construimos:</strong> Un menú principal con tres historias distintas de misterio y suspense,
-            caminos con varios finales, minijuegos integrados (como adivinar números, preguntas, cara o cruz,
-            piedra-papel-tijera, carreras o combates por turnos) y detalles visuales en consola como colores y pausas de
-            lectura.</li>
+          <li><strong>{{maria.titulo_funcion1_historia1}}</strong>{{maria.funcion1_historia1}}</li>
           <br>
-          <li><strong>Qué significó para mí:</strong> Fue mi primer contacto real programando en Java y trabajando en
-            equipo, aprendiendo a dar forma a una idea desde cero, coordinarnos entre compañeras y compañeros y ver cómo
-            las decisiones del usuario alteran la historia.</li>
+          <li><strong>{{maria.titulo_funcion1_historia2}}</strong> {{maria.funcion1_historia2}}</li>
         </ul>
 
         </p>

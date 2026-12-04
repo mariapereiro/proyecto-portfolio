@@ -12673,6 +12673,25 @@ p.lead {
   text-transform: uppercase;
 }
 
+#sideNav .img-profile {
+  transition: transform 0.3s ease;
+  object-fit: cover;
+}
+
+#sideNav .navbar-brand:hover .img-profile {
+  transform: scale(1.06);
+}
+
+.img-profile {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.img-profile:hover {
+  transform: scale(1.06) rotate(3deg);
+  border-color: #ffd6e4 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
 #sideNav .navbar-toggler:focus {
   outline-color: #d48a6e;
 }
