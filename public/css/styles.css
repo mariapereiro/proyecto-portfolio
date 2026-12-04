@@ -677,7 +677,7 @@ progress {
   color: #6c757d;
 }
 
-.container,
+/*.container,
 .container-fluid,
 .container-xxl,
 .container-xl,
@@ -691,7 +691,13 @@ progress {
   padding-left: calc(var(--bs-gutter-x) * 0.5);
   margin-right: auto;
   margin-left: auto;
+  background-color:rgb(236, 118, 118);
+  color: black;
 }
+h1,h2,h3,h4,h5,h6{
+  color: white;
+}
+*/
 
 @media (min-width: 576px) {
 
@@ -12774,151 +12780,45 @@ section.resume-section .resume-section-content {
 }
 
 
-/* PALETA DE COLORES */
-:root {
-    --bs-primary: #9D0B3E;
-    --bs-primary-rgb: 157, 11, 62;
-    --bs-link-color: #9D0B3E;
-    --bs-link-hover-color: #D98BA5;
+/*****************************************/
+/* === FORZAR FONDO DEGRADADO Y ESTILO CONTINUO === */
+html, body {
+  min-height: 100%;
+  background-color: #2b0c19 !important; /* Color de respaldo */
+  background-image: linear-gradient(135deg, #1a0912 0%, #5c0f24 50%, #9d0b3e 100%) !important;
+  background-attachment: fixed !important;
+  background-size: cover !important;
 }
 
-/* FONDO GENERAL */
-body {
-    background-color: #FFFEE5;
+.container,
+.container-fluid {
+  background-color: transparent !important;
 }
 
-/* HACER QUE LOS FONDOS OCUPEN TODO EL ANCHO */
 section.resume-section {
-    width: 100%;
-    max-width: none;
-    padding: 6rem 3rem;
+  /* Fondo blanco al 78% de opacidad (puedes bajarlo a 0.65 si lo quieres más transparente) */
+  background-color: rgba(255, 255, 255, 0.88) !important;
+  
+  /* Efecto cristal esmerilado que difumina el degradado de atrás */
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important; /* Compatibilidad con Safari */
+  
+  /* Borde sutil para simular el canto del cristal */
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  
+  border-radius: 16px !important;
+  margin: 2rem auto !important;
+  padding: 2.5rem !important;
+  max-width: 65rem !important;
+  min-height: auto !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25) !important;
 }
 
-section.resume-section .resume-section-content {
-    width: 100%;
-    max-width: 75rem;
-    margin: auto;
+h1, h2, h3, h4, h5, h6 {
+  color: #212529 !important;
 }
 
-/* PRESENTACIÓN: GRANATE */
-#about {
-    background-color: #9D0B3E;
-    color: #FFFEE5;
+hr {
+  display: none !important;
 }
 
-/* FORMACIÓN: ROSA */
-#educacion {
-    background-color: #D98BA5;
-    color: #422F15;
-}
-
-/* EXPERIENCIA: VERDE */
-#experiencia {
-    background-color: #7A9E7E;
-    color: #FFFFFF;
-}
-
-/* CERTIFICACIONES: BEIGE */
-#certificaciones {
-    background-color: #F1DCCB;
-    color: #422F15;
-}
-
-/* TÍTULOS */
-#about h1,
-#about h2,
-#about h3,
-#experiencia h2,
-#experiencia h3 {
-    color: #FFFEE5;
-}
-
-#educacion h2,
-#educacion h3,
-#certificaciones h2,
-#certificaciones h3 {
-    color: #422F15;
-}
-
-/* ENLACES Y FECHAS */
-.text-primary {
-    color: #9D0B3E !important;
-}
-
-/* ICONOS SOCIALES */
-.social-icons .social-icon {
-    background-color: #422F15;
-    color: #FFFEE5;
-    transition: all 0.3s ease;
-}
-
-.social-icons .social-icon:hover {
-    background-color: #D98BA5;
-    color: #422F15;
-    transform: translateY(-5px);
-}
-
-/* TARJETAS */
-.card {
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(66, 47, 21, 0.18);
-}
-
-/* EFECTO AL PASAR EL RATÓN */
-.card:hover {
-    transform: translateY(-6px);
-    transition: all 0.3s ease;
-}
-
-/* BOTONES */
-.btn-primary {
-    background-color: #9D0B3E;
-    border-color: #9D0B3E;
-    color: white;
-}
-
-.btn-primary:hover {
-    background-color: #78082F;
-    border-color: #78082F;
-}
-
-/* Fondos de las secciones */
-#about {
-    background-color: #9D0B3E;
-    color: #FFFEE5;
-}
-
-#education {
-    background-color: #D98BA5;
-    color: #422F15;
-}
-
-#experience {
-    background-color: #7A9E7E;
-    color: white;
-}
-
-#skills {
-    background-color: #F1DCCB;
-    color: #422F15;
-}
-
-#projects {
-    background-color: #422F15;
-    color: #FFFEE5;
-}
-
-/* Botones */
-.btn-primary {
-    background-color: #9D0B3E;
-    border-color: #9D0B3E;
-    color: white;
-}
-
-/* Tarjetas */
-.card {
-    border: none;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(66, 47, 21, 0.15);
-}
