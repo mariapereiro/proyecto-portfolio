@@ -9,34 +9,46 @@
 </head>
 
 <body>
-    <p class="titulo">Home</p>
-    <p id="descripcion">
-        Somos Myriam Nogales Iglesias, Marta Cazorla Pozo y María Pereiró González nos encanta aprender cosas nuevas de
-        informática, especialmente el desarrollo web y los nuevos retos de código.
-    </p>
-    <p class="titulo">
-        Conócenos
-        </h2>
+
+    <br>
+    <p class="titulo">Conócenos</p>
 
     <div class="contenedorTarjetas">
-        <div class="tarjetas">
-            <img class="foto" src="../img/marta.png" alt="">
-            <a class="nombre" href="marta">Marta Cazorla Pozo</a>
-            <p>Técnica de Sistemas Microinformáticos y redes y Desarrolladora de Aplicaciones web</p>
-        </div>
+        <a class="enlace-tarjeta" href="marta">
+            <div class="tarjetas">
+                <img class="foto" src="../img/marta.png" alt="Marta Cazorla Pozo">
+                <div>
+                    <span class="nombre">{{marta.nombre}} {{marta.apellidos}}</span>
+                    <p>{{homeMarta.descrip_marta}}</p>
+                </div>
+            </div>
+        </a>
 
-        <div class="tarjetas">
-            <img class="foto" src="../img/myriam.png" alt="">
-            <a class="nombre" href="myriam">Myriam Nogales Iglesias</a>
-            <p>Desarrolladora de Aplicaciones Multiplataforma y Web</p>
-        </div>
 
-        <div class="tarjetas">
-            <img class="foto" src="../img/maria.png" alt="">
-            <a class="nombre" href="maria">Maria Pereiró Gonzalez</a>
-            <p>Técnica Superior en Administración de Sistemas Informáticos en red y Desarrolladora de aplicaciones web</p>
-        </div>
+        <a class="enlace-tarjeta" href="myriam">
+            <div class="tarjetas">
+                <img class="foto" src="../img/myriam.png" alt="Myriam Nogales Iglesias">
+                <div>
+                    <span class="nombre">{{myriam.nombre}} {{myriam.apellidos}}</span>
+                    <p>{{homeMyriam.descrip_myriam}}</p>
+                </div>
+
+            </div>
+        </a>
+
+        <a class="enlace-tarjeta" href="maria">
+            <div class="tarjetas">
+                <img class="foto" src="../img/maria.png" alt="Maria Pereiró Gonzalez">
+                <div>
+                    <span class="nombre">{{maria.nombre}} {{maria.apellidos}}</span>
+                    <p>{{homeMaria.descrip_maria}}</p>
+                </div>
+
+            </div>
+        </a>
     </div>
+
+
 
 
 </body>

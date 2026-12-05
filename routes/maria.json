@@ -1,0 +1,146 @@
+[
+  {
+    "nombre": "María",
+    "apellidos": "Pereiró González",
+    "localidad": "Madrid, España",
+    "email": "pereirogonzalezmaria@email.com",
+    
+    "resumen_profesional_p1": "Estudiante de ",
+    "resumen_profesional_p1_1":"segundo año de Desarrollo de Aplicaciones Web ",
+    "resumen_profesiona_p1_2": "con formación previa cómo técnica Superior en ",
+    "resumen_profesional_p1_3":"Administración de Sistemas Informáticos en Red.",
+
+    "resumen_profesional_p2": "Tengo un interés ",
+    "resumen_profesional_p2_1":"especial por la IA ",
+    "resumen_profesional_p2_2": "para saber utilizarla como herramienta para optimizar y mejorar cada día en mi trabajo. Además tengo ",    
+    "resumen_profesiona_p2_3": "interés ",
+    "resumen_profesiona_p2_4": "por la programación especialmente en el ",
+    "resumen_profesiona_p2_5": "backend.",
+
+    "resumen_profesional_p3": "Soy una persona trabajadora, organizada y comprometida con mi trabajo. Tengo facilidad para el trabajo en equipo ya que me gusta escuchar las ideas de los demás y aprender otros puntos de vista, también me gusta ayudar y proponer ideas a la hora de trabajar.",
+
+    "url_foto": "../img/maria.png",
+    "url_linkedin": "https://www.linkedin.com/in/maria-pereiro-gonzalez/",
+    "url_gitHub": "https://github.com/mariapereiro",
+
+
+    "titulo_educacion1": "CICLO SUPERIOR DE DESARROLLO DE APLICACIONES WEB",
+    "institucion_educacion1": "Instituto Nebrija de Formación Profesional",
+    "localidad_educacion1": "Madrid, España",
+    "fecha_inicio_fin1": "septiembre 2025 - actualmente",
+ 
+    "titulo_educacion2": "ADMINISTRACIÓN DE SISTEMAS INFORMÁTICOS EN RED",
+    "institucion_educacion2": "Salesianos Atocha",
+    "localidad_educacion2": "Madrid, España",
+    "fecha_inicio_fin2": "septiembre 23 - junio 25",
+ 
+    "titulo_educacion3": "BACHILLERATO EN CIENCIAS SOCIALES",
+    "institucion_educacion3": "Colegio Virgen del Carmen",
+    "localidad_educacion3": "Toledo, España",
+    "fecha_inicio_fin3": "septiembre 2021 - junio 2023",
+ 
+
+    "puesto_experiencia_laboral": "Gestora de contenidos web",
+    "ubicacion_experiencia_laboral": "Madrid, España",
+    "tareas_experiencia_laboral1": "Redacción y publicación de noticias y artículos para el blog.",
+    "tareas_experiencia_laboral2": "Revisión y optimización de la página web del contenido en diferentes navegadores y dispositivos",
+    "fecha_experiencia_laboral": "2025",
+ 
+
+
+    "nombre_certificaciones1": "FUNDAMENTOS DE PYTHON 1",
+    "empresa_certificaciones1": "Cisco",
+    "horas_certificaciones1": "30 horas",
+    "fecha_certificaciones1": "2026",
+
+    "nombre_certificaciones2": "INTRODUCCION A LA CIBERSEGURIDAD",
+    "empresa_certificaciones2": "Cisco",
+    "horas_certificaciones2": "6 horas",
+    "fecha_certificaciones2": "2026",
+
+    "nombre_certificaciones3": "CCNA: REDES EMPRESARIALES, SEGURIDAD Y AUTOMATIZACIÓN",
+    "empresa_certificaciones3": "Cisco",
+    "horas_certificaciones3": "70 horas",
+    "fecha_certificaciones3": "2025",
+
+    "nombre_certificaciones4": "DATABASE DESIGN AND PROGRAMMING WITH MYSQL",
+    "empresa_certificaciones4": "Oracle Academy",
+    "fecha_certificaciones4": "2025",
+
+    "nombre_certificaciones5": "CCNAV7: INTRODUCTION TO NETWORKS",
+    "empresa_certificaciones5": "Cisco",
+    "fecha_certificaciones5": "2024",
+ 
+
+    "nombre_habilidad1": "Autodidacta",
+    "nombre_habilidad2": "Flexibilidad",
+    "nombre_habilidad3": "Trabajo en equipo",
+    "nombre_habilidad4": "Fuerte compromiso",
+    "nombre_habilidad5": "Confiable",
+    "nombre_habilidad6": "Organizada",
+    "nombre_habilidad7": "Puntual",
+    "nombre_habilidad8": "Trabajadora",
+    "nombre_habilidad9": "Interés por una mejora continua",
+
+
+    "nombre_idioma1": "Español",
+    "nivel_idioma1": "Lengua materna",
+
+    "nombre_idioma2": "Inglés",
+    "nivel_idioma2": "Nivel intermedio",
+
+
+    "lenguaje_herramienta_tecnologica": "Lenguajes y herramientas de programación",
+   
+    "categoria_lenguaje_back_front": "BACKEND Y FRONTED",
+    "lenguajes1": "Java | JavaScript | HTML5 | CSS3 | Node.js | Express",
+    
+    "categoria_lenguaje_bbdd": "BASE DE DATOS",
+    "lenguaje_bbdd": "MySQL | SQL",
+
+    "categoria_herramienta_redes": "REDES",
+    "funciones1": "Planificación y administración de redes | Configuración routers y switches | Implantación y administración de servicios dered e Internet",
+
+    "categoria_herramienta_admin_sistem": "ADMINISTRACIÓN DE SISTEMAS OPERATIVOS",
+    "funciones2": "Windows Server | Windows | Linux",
+
+    "categoria_herramienta_entornos": "ENTORNOS DE DESARROLLO Y HERRAMIENTAS",
+    "entornos": "SpringToolSuite4 | Visual Studio Code | XAMPP | GitKraken | Cisco Packet Tracer",
+    
+    "categoria_herramienta_disenio": "DISEÑO",
+    "entorno_diseño": "Figma",
+
+
+    "titulo_porfolio": "Porfolio",
+    "descripcion_porfolio": "Proyecto de simulación de agencia/equipo freelance enfocado en construir una presencia digital efectiva para atraer potenciales clientes. Se ha diseñado y desarrollado una aplicación web completa que une la presentación comercial de servicios y trabajos con una base de datos estructurada para gestionar la información.",
+    "titulo_funcion1_porfolio":"Backend y datos:",
+    "funcion1_porfolio":"Implementación de lógica de servidor en Node.js y conexión/gestión de datos con MySQL/MariaDB.",
+    "titulo_funcion2_porfolio": "Frontend:",
+    "funcion2_porfolio": "Renderizado de vistas dinámicas con express-handlebars y maquetación centrada en la claridad de la propuesta del equipo.",
+    "titulo_funcion3_porfolio": "Competencias clave:",
+    "funcion3_porfolio":" Resolución autónoma de problemas mediante documentación oficial, organización del trabajo en equipo y traducción de objetivos de negocio/cliente a soluciones web.",
+
+    "titulo_juego_cuatro": "Juego 4 en raya",
+    "descripcion_juego_cuatro": "Aplicación del clásico juego 4 en Raya desarrollada en grupo en Java, donde dos jugadores compiten en un tablero de 6x7 turnos a turnos, eligiendo ficha, consultando reglas y guardando su progreso y ranking en una base de datos.",
+    "titulo_funcion1_juego_cuatro":"Qué construimos:",
+    "funcion1_juego_cuatro":"Toda la dinámica de partida (turnos aleatorios, caída de fichas por gravedad, validación de jugadas y detección de victorias en horizontal, vertical y ambas diagonales o empate), además de registro de jugadores, ranking y persistencia de resultados.",
+    "titulo_funcion2_juego_cuatro": "Cómo lo organizamos: ",
+    "funcion2_juego_cuatro": "Dividimos el código por responsabilidades (arranque y menús, lógica del juego y tablero, datos de jugador, y acceso a base de datos mediante DAO y conexión reutilizable) para mantener el proyecto ordenado y fácil de",
+    "titulo_funcion3_juego_cuatro":"Un reto que resolvimos:",
+    "funcion3_juego_cuatro":"Investigamos cómo proteger las contraseñas en lugar de guardarlas en texto plano; descartamos opciones débiles que vimos al principio y aplicamos SHA-256 analizando juntos cómo funciona paso a paso.",
+
+
+    "titulo_trivial": "Trivial",
+    "descripcion_trivial": "Aplicación web de Trivial desarrollada en equipo con HTML, CSS y JavaScript, donde el usuario elige entre seis categorías temáticas (Geografía, Historia, Arte, Ciencia y Naturaleza, Deportes y Entretenimiento) para responder preguntas y sumar puntos hasta llegar a 100.",
+    "titulo_funcion1_trivial":"Qué construimos:",
+    "funcion1_trivial":"Un tablero de inicio con fichas de colores por categoría, pantallas de preguntas cargadas de forma dinámica desde una API externa, mezcla aleatoria de las opciones de respuesta, marcador de puntos guardado en el navegador y botón para reiniciar la partida.",
+ 
+    "titulo_historia": "Historia conversacional",
+    "descripcion_historia": "Primer proyecto que desarrollé en Java, trabajado en grupo, consistente en una historia interactiva por consola donde el jugador toma decisiones que cambian el rumbo de la trama y supera distintos minijuegos para avanzar.",
+    "titulo_funcion1_historia1":"Qué construimos",
+    "funcion1_historia1":"Un menú principal con tres historias distintas de misterio y suspense, caminos con varios finales, minijuegos integrados (como adivinar números, preguntas, cara o cruz, piedra-papel-tijera, carreras o combates por turnos) y detalles visuales en consola como colores y pausas de lectura.",
+    "titulo_funcion1_historia2":"Qué significó para mí:",
+    "funcion1_historia2":"Fue mi primer contacto real programando en Java y trabajando en equipo, aprendiendo a dar forma a una idea desde cero, coordinarnos entre compañeras y compañeros y ver cómo las decisiones del usuario alteran la historia."
+
+  }
+]
