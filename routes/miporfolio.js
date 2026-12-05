@@ -4,7 +4,7 @@ const router= express.Router()
 const secciones = require('./secciones.json');
 const datosMaria = require('./maria.json');
 const datosMarta = require('./marta.json');
-const datosMyriam = require('./marta.json');
+const datosMyriam = require('./myriam.json');
 
 
 router.get("/maria", (req, res)=>{
