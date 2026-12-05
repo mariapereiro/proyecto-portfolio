@@ -3,28 +3,22 @@
     <!-- About-->
     <section class="resume-section" id="about">
         <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-                src="../img/myriam.png" alt="..." /></span>
+                src={{myriam.url_foto}} alt="..." /></span>
         <div class="resume-section-content">
             <h1 class="mb-0">
-                Myriam
-                <span class="text-primary">Nogales</span>
+                {{myriam.nombre}}
+                <span class="text-primary">{{myriam.apellidos}}</span>
             </h1>
             <div class="subheading mb-5">
-                Avenida Santuario de Valverde 78 · +34 665 29 09 64 ·
-                <a href="mailto:mnogalesiglesias@outlook.com">mnogalesiglesias@outlook.com</a>
+                {{myriam.localidad}} · {{myriam.telefono}} ·
+                <a href="mailto:mnogalesiglesias@outlook.com">{{myriam.email}}</a>
             </div>
-            <p class="lead mb-5">Estudiante del doble ciclo formativo de grado superior en Desarrollo de Aplicaciones
-                Multiplataforma y Web (DAM/DAW).
-                Cuento con experiencia práctica en desarrollo backend y frontend con tecnologías como Spring Boot,
-                Angular, Java y Unity,
-                además de control de calidad de software y gestión de versiones. Orientada a la resolución eficiente de
-                problemas,
-                la creación de interfaces accesibles y el trabajo colaborativo en entornos ágiles.</p>
+            <p class="lead mb-5">{{myriam.resumen_profesional_p1}}</p>
 
             <div class="social-icons">
-                <a class="social-icon" href="https://www.linkedin.com/in/myriam-nogales" target="_blank"><i
+                <a class="social-icon" href={{myriam.url_linkedin}} target="_blank"><i
                         class="fab fa-linkedin-in"></i></a>
-                <a class="social-icon" href="https://github.com/mymimis" target="_blank"><i
+                <a class="social-icon" href={{myriam.url_gitHub}} target="_blank"><i
                         class="fab fa-github"></i></a>
             </div>
         </div>
@@ -37,22 +31,22 @@
     <!-- Education-->
     <section class="resume-section" id="educacion">
         <div class="resume-section-content">
-            <h2 class="mb-5">Educacion</h2>
+            <h2 class="mb-5">{{secciones.educacion}}</h2>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Grado superior de Desarrollo de Aplicaciones Multiplataforma</h3>
-                    <div class="subheading mb-3">Instituto Nebrija de Formación Profesional-Edificio Joaquín María López
+                    <h3 class="mb-0">{{myriam.titulo_educacion1}}</h3>
+                    <div class="subheading mb-3">{{myriam.institucion_educacion1}}
                     </div>
                 </div>
-                <div class="flex-shrink-0"><span class="text-primary">Septiembre 2023 - Junio 2025</span></div>
+                <div class="flex-shrink-0"><span class="text-primary">{{myriam.fecha_inicio_fin1}}</span></div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Doble grado superior de Desarrollo de Aplicaciones Web</h3>
-                    <div class="subheading mb-3">Instituto Nebrija de Formación Profesional-Edificio Joaquín María López
+                    <h3 class="mb-0">{{myriam.titulo_educacion2}}</h3>
+                    <div class="subheading mb-3">{{myriam.institucion_educacion2}}
                     </div>
                 </div>
-                <div class="flex-shrink-0"><span class="text-primary">Septiembre 2026 - Junio 2027</span></div>
+                <div class="flex-shrink-0"><span class="text-primary">{{myriam.fecha_inicio_fin2}}</span></div>
             </div>
     </section>
     <hr class="m-0" />
@@ -62,34 +56,30 @@
     <!-- Experience-->
     <section class="resume-section" id="experiencia">
         <div class="resume-section-content">
-            <h2 class="mb-5">Experiencia</h2>
+            <h2 class="mb-5">{{secciones.experiencia_laboral}}</h2>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Desarrolladora de Software y Control de Calidad (Prácticas)</h3>
-                    <div class="subheading mb-3">AwakeLab | Madrid </div>
+                    <h3 class="mb-0">{{myriam.puesto_experiencia_laboral1}}</h3>
+                    <div class="subheading mb-3">{{myriam.ubicacion_experiencia_laboral1}}</div>
                     <ul>
-                        <li>Ejecución y seguimiento del aseguramiento de la calidad (QA) en plataformas formativas para
-                            cursos del SEPE.</li>
-                        <li>Detección, documentación y reporte de incidencias técnicas en contenidos y plataformas
-                            digitales.</li>
-                        <li>Validación de estándares de usabilidad, accesibilidad y experiencia de usuario.</li>
+                        <li>{{myriam.tareas_experiencia_laboral1_1}}</li>
+                        <li>{{myriam.tareas_experiencia_laboral1_2}}</li>
+                        <li>{{myriam.tareas_experiencia_laboral1_3}}</li>
                     </ul>
                 </div>
-                <div class="flex-shrink-0"><span class="text-primary">marzo-abril 20026</span></div>
+                <div class="flex-shrink-0"><span class="text-primary">{{myriam.fecha_experiencia_laboral1}}</span></div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Desarrolladora Junior de Videojuegos y Apps Móviles (Prácticas)</h3>
-                    <div class="subheading mb-3">Compañía de Jesús | Madrid</div>
+                    <h3 class="mb-0">{{myriam.puesto_experiencia_laboral2}}</h3>
+                    <div class="subheading mb-3">{{myriam.ubicacion_experiencia_laboral2}}</div>
                     <ul>
-                        <li>Diseño, programación y despliegue de mecánicas de interacción para un videojuego móvil
-                            utilizando C# y Unity.</li>
-                        <li>Gestión y control de versiones colaborativo del código fuente mediante GitLab.</li>
-                        <li>Optimización de assets tridimensionales y rendimiento general de la aplicación en
-                            dispositivos móviles.</li>
+                        <li>{{myriam.tareas_experiencia_laboral2_1}}</li>
+                        <li>{{myriam.tareas_experiencia_laboral2_2}}</li>
+                        <li>{{myriam.tareas_experiencia_laboral2_3}}</li>
                     </ul>
                 </div>
-                <div class="flex-shrink-0"><span class="text-primary">abril-junio 2026</span></div>
+                <div class="flex-shrink-0"><span class="text-primary">{{myriam.fecha_experiencia_laboral2}}</span></div>
             </div>
         </div>
     </section>
@@ -100,18 +90,18 @@
     <!--Certificaciones-->
     <section class="resume-section" id="certificaciones">
         <div class="resume-section-content">
-            <h2 class="mb-5">Certificados</h2>
+            <h2 class="mb-5">{{secciones.certificaciones}}</h2>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Python: PCAP-X – Certified Python Backend & Automation Specialist</h3>
-                    <div class="subheading mb-3">Pythonic Enterprise Foundation (PEF)</div>
+                    <h3 class="mb-0">{{myriam.nombre_certificaciones1}}</h3>
+                    <div class="subheading mb-3">{{myriam.empresa_certificaciones1}}</div>
                 </div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Flutter/Dart: CFAD – Certified Cross-Platform Mobile Developer (Flutter & Dart)
+                    <h3 class="mb-0">{{myriam.nombre_certificaciones2}}
                     </h3>
-                    <div class="subheading mb-3">Open Mobile Architecture Board (OMAB)</div>
+                    <div class="subheading mb-3">{{myriam.empresa_certificaciones2}}</div>
                 </div>
             </div>
     </section>
@@ -122,31 +112,31 @@
 
     <section class="resume-section" id="habilidades">
         <div class="resume-section-content">
-            <h2 class="mb-5">Habilidades</h2>
+            <h2 class="mb-5">{{secciones.habilidades}}</h2>
             <ul class="fa-ul mb-0">
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Trabajo en equipo y comunicación técnica.
+                    {{myriam.nombre_habilidad1}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Pensamiento analítico y resolución de problemas
+                    {{myriam.nombre_habilidad2}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Capacidad de adaptación yaprendizaje autónomo.
+                    {{myriam.nombre_habilidad3}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Atención al detalle y enfoque en la calidad del código.
+                    {{myriam.nombre_habilidad4}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Capacidad de síntesis y documentación técnica clara.
+                    {{myriam.nombre_habilidad5}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Receptividad al feedback y revisión constructiva de código.
+                    {{myriam.nombre_habilidad6}}
                 </li>
             </ul>
         </div>
@@ -157,12 +147,10 @@
 
     <section class="resume-section" id="idiomas">
         <div class="resume-section-content">
-            <h2 class="mb-5">Idiomas</h2>
+            <h2 class="mb-5">{{secciones.idiomas}}</h2>
 
-            <h3 class="mb-0">Español</h3>
-            <div class="subheading mb-3">Lengua Materna</div>
-            <h3 class="mb-0">Ingles</h3>
-            <div class="subheading mb-3">Nivel Intermedio (B2)</div>
+            <h3 class="mb-0">{{myriam.nombre_idioma1}}</h3>
+            <div class="subheading mb-3">{{myriam.nivel_idioma1}}</div>
         </div>
     </section>
     <hr class="m-0" />
@@ -171,7 +159,7 @@
     <!-- herramientas-->
     <section class="resume-section" id="herramientas">
         <div class="resume-section-content">
-            <h2 class="mb-5">Herramientas y Tecnologias</h2>
+            <h2 class="mb-5">{{secciones.herramientasTech}}</h2>
             <ul class="list-inline dev-icons">
                 <li class="list-inline-item"><i class="fab fa-html5"></i></li>
                 <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
@@ -190,24 +178,23 @@
             <ul class="fa-ul mb-0">
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Lenguajes: Java, C#, JavaScript, HTML5, CSS3, SQL
+                    {{myriam.categoria_lenguaje_1}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Frameworks y Librerías: Spring Boot, Angular, React.
+                    {{myriam.categoria_lenguaje_2}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Motores y UI/UX: Unity, Figma.
+                    {{myriam.categoria_lenguaje_3}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Bases de Datos y Análisis: MySQL, Power BI.
+                    {{myriam.categoria_lenguaje_4}}
                 </li>
                 <li>
                     <span class="fa-li"><i class="fas fa-check"></i></span>
-                    Entornos y Herramientas: Git, GitHub, GitLab, Visual Studio, VS Code, Trello.
-
+                    {{myriam.categoria_lenguaje_5}}
                 </li>
             </ul>
         </div>
@@ -218,55 +205,49 @@
 
     <section class="resume-section" id="proyectos">
         <div class="resume-section-content">
-            <h2 class="mb-5">Proyectos</h2>
+            <h2 class="mb-5">{{secciones.proyectos}}</h2>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">CRM Empresarial Full Stack</h3>
-                    <div class="subheading mb-3">Angular 20 · Spring Boot (Java 21) · MySQL · Git</div>
+                    <h3 class="mb-0">{{myriam.titulo_proyecto1}}</h3>
+                    <div class="subheading mb-3">{{myriam.tecnologias_proyecto1}}</div>
                     <div>
                         <ul>
-                            <li>Aplicación web integral para gestión de clientes, autenticación de usuarios y
-                                administración de roles.</li>
-                            <li>Implementación de API RESTful, consultas optimizadas a base de datos relacional y
-                                arquitectura desacoplada.</li>
+                            <li>{{myriam.funcion1_proyecto1}}</li>
+                            <li>{{myriam.funcion2_proyecto1}}</li>
                         </ul>
                     </div>
                 </div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">App Móvil de Monitorización y Alertas en Tiempo Real</h3>
-                    <div class="subheading mb-3">Java / C# · WebSockets / REST · Git</div>
+                    <h3 class="mb-0">{{myriam.titulo_proyecto2}}</h3>
+                    <div class="subheading mb-3">{{myriam.tecnologias_proyecto2}}</div>
                     <div>
                         <ul>
-                            <li>Desarrollo colaborativo en equipo multidisciplinar de una app móvil para supervisión y
-                                alerta de parámetros críticos.</li>
-                            <li>Integración de notificaciones instantáneas y visualización gráfica de métricas del
-                                sistema.</li>
+                            <li>{{myriam.funcion1_proyecto2}}</li>
+                            <li>{{myriam.funcion2_proyecto2}}</li>
                         </ul>
                     </div>
                 </div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Asistente Virtual Conversacional</h3>
-                    <div class="subheading mb-3">Java · MySQL · JDBC</div>
+                    <h3 class="mb-0">{{myriam.titulo_proyecto3}}</h3>
+                    <div class="subheading mb-3">{{myriam.tecnologias_proyecto3}}</div>
                     <div>
                         <ul>
-                            <li>Software conversacional con persistencia de sesiones y almacenamiento estructurado de
-                                interacciones en base de datos.</li>
+                            <li>{{myriam.funcion1_proyecto3}}</li>
                         </ul>
                     </div>
                 </div>
             </div>
             <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                 <div class="flex-grow-1">
-                    <h3 class="mb-0">Experiencia Interactiva 3D</h3>
-                    <div class="subheading mb-3">Unity · C#</div>
+                    <h3 class="mb-0">{{myriam.titulo_proyecto4}}</h3>
+                    <div class="subheading mb-3">{{myriam.tecnologias_proyecto4}}</div>
                     <div>
                         <ul>
-                            <li>Creación de entornos interactivos tridimensionales con físicas, diseño de interfaces de
-                                usuario y modelado de escenarios.</li>
+                            <li>{{myriam.funcion1_proyecto4}}</li>
                         </ul>
                     </div>
                 </div>
