@@ -1,6 +1,150 @@
 [
   {
     "nombre": "Marta",
-    "apellidos":"Cazorla Pozo"
+    "apellidos": "Cazorla Pozo",
+    "localidad": "Madrid, España",
+    "telefono": "601 462 934",
+    "email": "marcazpozo@gmail.com",
+
+    "resumen_profesional_p1": "Estudiante de ",
+    "resumen_profesional_p1_1": "Desarrollo de Aplicaciones Web ",
+    "resumen_profesional_p1_2": "con formación previa como técnica en ",
+    "resumen_profesional_p1_3": "Sistemas Microinformáticos y Redes.",
+
+    "resumen_profesional_p2": "Tengo experiencia en ",
+    "resumen_profesional_p2_1": "instalación, configuración y mantenimiento de equipos, ",
+    "resumen_profesional_p2_2": "gestión de redes e incidencias técnicas. Me interesa el aprendizaje continuo y ",
+    "resumen_profesional_p2_3": "la programación ",
+    "resumen_profesional_p2_4": "y el desarrollo de aplicaciones web, ",
+    "resumen_profesional_p2_5": "buscando mejorar mis conocimientos y habilidades técnicas.",
+
+    "resumen_profesional_p3": "Soy una persona comprometida, creativa y con facilidad para trabajar en equipo. Destaco por combinar mis conocimientos técnicos con mis habilidades sociales, mi capacidad de comunicación y mi motivación por aprender. Me gusta colaborar, aportar ideas y encontrar soluciones a los problemas.",
+
+    "url_foto": "../img/marta.png",
+    "url_linkedin": "https://www.linkedin.com/in/martacazorlapozo/",
+    "url_gitHub": "https://github.com/maartaczr",
+
+    "titulo_educacion1": "GRADO SUPERIOR DE DESARROLLO DE APLICACIONES WEB",
+    "institucion_educacion1": "Instituto Nebrija de Formación Profesional",
+    "localidad_educacion1": "Madrid, España",
+    "fecha_inicio_fin1": "septiembre 2025 - actualmente",
+
+    "titulo_educacion2": "TÉCNICO DE SISTEMAS MICROINFORMÁTICOS Y REDES",
+    "institucion_educacion2": "FP Euroformac",
+    "localidad_educacion2": "Madrid, España",
+    "fecha_inicio_fin2": "septiembre 2023 - mayo 2025",
+
+    "puesto_experiencia_laboral": "Dependienta de tienda",
+    "empresa_experiencia_laboral": "El Corte Inglés",
+    "ubicacion_experiencia_laboral": "Madrid, España",
+    "tareas_experiencia_laboral1": "Atención al cliente y gestión de caja.",
+    "tareas_experiencia_laboral2": "Reposición de productos y organización del almacén.",
+    "fecha_experiencia_laboral": "julio 2026 - septiembre 2026",
+
+    "puesto_experiencia_laboral2": "Educación y voluntariado",
+    "empresa_experiencia_laboral2": "Fundación Atlético de Madrid",
+    "ubicacion_experiencia_laboral2": "Madrid, España",
+    "tareas_experiencia_laboral2_1": "Participación en actividades de atención ante desastres naturales.",
+    "tareas_experiencia_laboral2_2": "Fomento del deporte y la competición en colectivos de personas con discapacidad.",
+    "tareas_experiencia_laboral2_3": "Participación en visitas hospitalarias con jugadores a la planta infantil.",
+    "fecha_experiencia_laboral2": "2021 - actualmente",
+
+    "puesto_experiencia_laboral3": "Auxiliar de administración",
+    "empresa_experiencia_laboral3": "Colizeum Arena Gaming Center",
+    "ubicacion_experiencia_laboral3": "Madrid, España",
+    "tareas_experiencia_laboral3_1": "Manejo de TPV y herramientas de Excel.",
+    "tareas_experiencia_laboral3_2": "Gestión y organización del almacén.",
+    "fecha_experiencia_laboral3": "2025",
+
+    "puesto_experiencia_laboral4": "Resolución de problemas técnicos",
+    "empresa_experiencia_laboral4": "Colizeum Arena Gaming Center",
+    "ubicacion_experiencia_laboral4": "Madrid, España",
+    "tareas_experiencia_laboral4_1": "Montaje y configuración de equipos informáticos.",
+    "tareas_experiencia_laboral4_2": "Resolución de problemas técnicos y asistencia a usuarios.",
+    "fecha_experiencia_laboral4": "julio 2010 - diciembre 2011",
+
+    "nombre_certificaciones1": "FUNDAMENTOS DE PYTHON 1",
+    "empresa_certificaciones1": "Cisco",
+    "horas_certificaciones1": "30 horas",
+    "fecha_certificaciones1": "2026",
+
+    "nombre_certificaciones2": "TIPOS DE DATOS, VARIABLES Y E/S BÁSICAS",
+    "empresa_certificaciones2": "Cisco",
+    "horas_certificaciones2": "30 horas",
+    "fecha_certificaciones2": "2025",
+
+    "nombre_certificaciones3": "INTRODUCCIÓN A PYTHON Y LA PROGRAMACIÓN",
+    "empresa_certificaciones3": "Cisco",
+    "horas_certificaciones3": "30 horas",
+    "fecha_certificaciones3": "2025",
+
+    "nombre_certificaciones4": "CERTIFICADO EN TÉCNICO EN REDES",
+    "empresa_certificaciones4": "Cisco",
+    "horas_certificaciones4": "30 horas",
+    "fecha_certificaciones4": "2025",
+
+    "nombre_certificaciones5": "IT SKILLS - MAD - LINUX UNHATCHED",
+    "empresa_certificaciones5": "Cisco",
+    "horas_certificaciones5": "20 horas",
+    "fecha_certificaciones5": "2025",
+
+    "nombre_habilidad1": "Trabajo en equipo",
+    "nombre_habilidad2": "Creatividad",
+    "nombre_habilidad3": "Comunicación eficaz con los usuarios",
+    "nombre_habilidad4": "Flexibilidad",
+
+    "nombre_idioma1": "Español",
+    "nivel_idioma1": "Lengua materna",
+
+    "nombre_idioma2": "Inglés",
+    "nivel_idioma2": "Nivel intermedio",
+
+    "lenguaje_herramienta_tecnologica": "Lenguajes y herramientas de programación",
+
+    "categoria_lenguaje_back_front": "FRONTEND Y BACKEND",
+    "lenguajes1": "HTML | CSS | JavaScript | Node.js",
+
+    "categoria_lenguaje_frameworks": "FRAMEWORKS Y TECNOLOGÍAS WEB",
+    "lenguajes2": "Angular | React | WordPress",
+
+    "categoria_lenguaje_bbdd": "BASE DE DATOS",
+    "lenguaje_bbdd": "No especificado",
+
+    "categoria_herramienta_redes": "REDES Y SISTEMAS",
+    "funciones1": "Instalación, configuración y mantenimiento de equipos informáticos | Gestión de redes | Resolución de incidencias técnicas",
+
+    "categoria_herramienta_admin_sistem": "ADMINISTRACIÓN DE SISTEMAS OPERATIVOS",
+    "funciones2": "Linux | Clonezilla | VirtualBox",
+
+    "categoria_herramienta_entornos": "ENTORNOS DE DESARROLLO Y HERRAMIENTAS",
+    "entornos": "Visual Studio Code | Excel | TPV",
+
+    "categoria_herramienta_disenio": "EDICIÓN Y DISEÑO",
+    "entorno_diseño": "OBS Studio | OpenShot",
+
+    "titulo_porfolio": "Porfolio",
+    "descripcion_porfolio": "Proyecto de simulación de un equipo freelance con una aplicación web completa que muestra sus servicios y proyectos y almacena la información en una base de datos. El objetivo es desarrollar una presencia digital para presentar los servicios del equipo y gestionar la información.",
+    "titulo_funcion1_porfolio": "Desarrollo web:",
+    "funcion1_porfolio": "Desarrollo de una aplicación web utilizando Node.js y express-handlebars para mostrar los servicios y proyectos del equipo.",
+    "titulo_funcion2_porfolio": "Backend y datos:",
+    "funcion2_porfolio": "Uso de MySQL/MariaDB para almacenar y gestionar la información de la aplicación.",
+    "titulo_funcion3_porfolio": "Competencias clave:",
+    "funcion3_porfolio": "Trabajo en equipo, autonomía en la resolución de problemas y capacidad para transformar las necesidades de un cliente en soluciones web.",
+
+    "titulo_juego_cuatro": "Juego 4 en raya",
+    "descripcion_juego_cuatro": "Juego clásico del 4 en Raya desarrollado en grupo con Java, en el que dos jugadores compiten por turnos en un tablero de 6x7. Los jugadores pueden elegir sus fichas y consultar las reglas durante la partida.",
+    "titulo_funcion1_juego_cuatro": "Desarrollo del juego:",
+    "funcion1_juego_cuatro": "Implementación de la dinámica de partida, turnos, colocación de fichas y comprobación de las condiciones de victoria.",
+    "titulo_funcion2_juego_cuatro": "Gestión de datos:",
+    "funcion2_juego_cuatro": "Almacenamiento del progreso de las partidas y del ranking de jugadores mediante una base de datos.",
+    "titulo_funcion3_juego_cuatro": "Trabajo en equipo:",
+    "funcion3_juego_cuatro": "Organización del código y división de responsabilidades para desarrollar una aplicación estructurada y funcional.",
+
+    "titulo_trivial": "Trivial",
+    "descripcion_trivial": "Aplicación web de preguntas y respuestas desarrollada en equipo con HTML, CSS y JavaScript. El usuario puede elegir entre seis categorías temáticas y responder preguntas para conseguir puntos hasta alcanzar 100.",
+    "titulo_funcion1_trivial": "Qué construimos:",
+    "funcion1_trivial": "Un tablero inicial con fichas de colores por categoría y pantallas de preguntas cargadas dinámicamente desde una API externa.",
+    "titulo_funcion2_trivial": "Funcionalidades:",
+    "funcion2_trivial": "Mezcla aleatoria de las opciones de respuesta, marcador de puntos almacenado en el navegador y botón para reiniciar la partida."
   }
 ]

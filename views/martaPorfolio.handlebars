@@ -1,183 +1,253 @@
-<!-- Page Content-->
 <div class="container-fluid p-0">
 
-	<!-- About-->
+	<!-- About -->
 	<section class="resume-section" id="about">
-		<span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
-				src="../img/marta.png" alt="..." /></span>
-
+		<span class="d-none d-lg-block">
+			<img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="{{marta.url_foto}}" alt="Foto de Marta" />
+		</span>
 		<div class="resume-section-content">
-
 			<h1 class="mb-0">
-				MARTA
-				<span class="text-primary">Cazorla Pozo</span>
+				{{marta.nombre}}
+				<span class="text-primary">{{marta.apellidos}}</span>
 			</h1>
 			<div class="subheading mb-5">
-				Madrid · 601 462 934 <br>
-				<a href="mailto:name@email.com">marcazpozo@gmail.com</a>
+				{{marta.localidad}} · {{marta.telefono}} <br>
+				<a href="mailto:{{marta.email}}">{{marta.email}}</a>
 			</div>
-			<p class="lead mb-5">Estudiante de Desarrollo de Aplicaciones Web Técnica en Sistemas
-				Microinformáticos y Redes, con experiencia en instalación, configuración y
-				mantenimiento de equipos, gestión de redes e incidencias técnicas. <br>
 
-				Destaco por integrar conocimientos técnicos con habilidades sociales, motivación
-				por el aprendizaje continuo y compromiso en proyectos que impulsen mi
-				crecimiento profesional y aporten valor al equipo</p>
+			<p class="lead mb-5">
+				{{marta.resumen_profesional_p1}}
+				<strong>{{marta.resumen_profesional_p1_1}}</strong>
+				{{marta.resumen_profesional_p1_2}}
+				<strong>{{marta.resumen_profesional_p1_3}}</strong>
+				<br><br>
+				{{marta.resumen_profesional_p2}}
+				<strong>{{marta.resumen_profesional_p2_1}}</strong>
+				{{marta.resumen_profesional_p2_2}}
+				<strong>{{marta.resumen_profesional_p2_3}}</strong>
+				{{marta.resumen_profesional_p2_4}}
+				<strong>{{marta.resumen_profesional_p2_5}}</strong>
+				<br><br>
+				{{marta.resumen_profesional_p3}}
+			</p>
+
 			<div class="social-icons">
-				<a class="social-icon" href="https://www.linkedin.com/in/martacazorlapozo/" target="_blank"><i
-						class="fab fa-linkedin-in"></i></a>
-				<a class="social-icon" href="https://github.com/maartaczr" target="_blank"><i
-						class="fab fa-github"></i></a>
+				<a class="social-icon" href="{{marta.url_linkedin}}" target="_blank">
+					<i class="fab fa-linkedin-in"></i>
+				</a>
+				<a class="social-icon" href="{{marta.url_gitHub}}" target="_blank">
+					<i class="fab fa-github"></i>
+				</a>
 			</div>
 		</div>
 	</section>
 
 	<hr class="m-0" />
 
-	<!-- Education-->
+	<!-- Education -->
 	<section class="resume-section" id="educacion">
 		<div class="resume-section-content">
-			<h2 class="mb-5">Educación</h2>
+			<h2 class="mb-5">{{secciones.educacion}}</h2>
+
 			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
 				<div class="flex-grow-1">
-					<h3 class="mb-0">Grado Superior de Desarrollo de Aplicaciones Web</h3>
-					<div class="subheading mb-3">Instituto Nebrija de Formación Profesional</div>
-					<div></div>
+					<h3 class="mb-0">{{marta.titulo_educacion1}}</h3>
+					<div class="subheading mb-3">{{marta.institucion_educacion1}}</div>
+					<div>{{marta.localidad_educacion1}}</div>
 				</div>
-				<div class="flex-shrink-0"><span class="text-primary">2025 – Present | Madrid</span></div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_inicio_fin1}}</span>
+				</div>
 			</div>
-			<div class="d-flex flex-column flex-md-row justify-content-between">
+
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
 				<div class="flex-grow-1">
-					<h3 class="mb-0">Técnico de Sistemas Microinformáticos y Redes</h3>
-					<div class="subheading mb-3">FP Euroformac</div>
+					<h3 class="mb-0">{{marta.titulo_educacion2}}</h3>
+					<div class="subheading mb-3">{{marta.institucion_educacion2}}</div>
+					<div>{{marta.localidad_educacion2}}</div>
 				</div>
-				<div class="flex-shrink-0"><span class="text-primary">09/2023 – 05/2025 | Madrid</span></div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_inicio_fin2}}</span>
+				</div>
 			</div>
 		</div>
 	</section>
-	<hr class="m-0" />
 
 	<hr class="m-0" />
-	<!-- Experience-->
+
+	<!-- Experience -->
 	<section class="resume-section" id="experiencia">
 		<div class="resume-section-content">
-			<h2 class="mb-5">Experiencia</h2>
-			<div class="d-flex flex-column flex-md-row justify-content-between">
-				<div class="flex-grow-1">
-					<h3 class="mb-0">El Corte Inglés</h3>
-					<div class="subheading mb-3">Dependienta de tienda</div>
-					<p>• Cajera, Reposición/Almacen</p>
-				</div>
-				<div class="flex-shrink-0"><span class="text-primary">07/2026 – 09/2026 | Madrid</span></div>
-			</div><br><br>
+			<h2 class="mb-5">{{secciones.experiencia_laboral}}</h2>
+
 			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
 				<div class="flex-grow-1">
-					<h3 class="mb-0">Fundación Atlético de Madrid</h3>
-					<div class="subheading mb-3">Educacion</div>
-					<p>• Atención en desastres naturales, fomento del deporte y la competición de
-						colectivos de personas con discapacidad, visitas a hospitales con jugadores a
-						planta hospitalaria infantil</p>
+					<h3 class="mb-0">{{marta.empresa_experiencia_laboral}}</h3>
+					<div class="subheading mb-3">{{marta.puesto_experiencia_laboral}}</div>
+					<ul>
+						<li>{{marta.tareas_experiencia_laboral1}}</li>
+						<li>{{marta.tareas_experiencia_laboral2}}</li>
+					</ul>
 				</div>
-				<div class="flex-shrink-0"><span class="text-primary">2021 – Presente | Madrid</span></div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_experiencia_laboral}}</span>
+				</div>
 			</div>
+
 			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
 				<div class="flex-grow-1">
-					<h3 class="mb-0">Colizeum Arena Gaming Center</h3>
-					<div class="subheading mb-3">Auxiliar de administración</div>
-					<p>
-						• Manejo TPV, Excel, gestion del almacen</p>
+					<h3 class="mb-0">{{marta.empresa_experiencia_laboral2}}</h3>
+					<div class="subheading mb-3">{{marta.puesto_experiencia_laboral2}}</div>
+					<ul>
+						<li>{{marta.tareas_experiencia_laboral2_1}}</li>
+						<li>{{marta.tareas_experiencia_laboral2_2}}</li>
+						<li>{{marta.tareas_experiencia_laboral2_3}}</li>
+					</ul>
 				</div>
-				<div class="flex-shrink-0"><span class="text-primary">2025 – 2025 | Madrid, España</span></div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_experiencia_laboral2}}</span>
+				</div>
 			</div>
+
 			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
 				<div class="flex-grow-1">
-					<h3 class="mb-0">Colizeum Arena Gaming Center</h3>
-					<div class="subheading mb-3">Resolución de problemas</div>
-					<p>• Montaje de equipos, resolver problemas a los usuarios</p>
+					<h3 class="mb-0">{{marta.empresa_experiencia_laboral3}}</h3>
+					<div class="subheading mb-3">{{marta.puesto_experiencia_laboral3}}</div>
+					<ul>
+						<li>{{marta.tareas_experiencia_laboral3_1}}</li>
+						<li>{{marta.tareas_experiencia_laboral3_2}}</li>
+					</ul>
 				</div>
-				<div class="flex-shrink-0"><span class="text-primary">July 2010 - December 2011</span></div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_experiencia_laboral3}}</span>
+				</div>
+			</div>
+
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.empresa_experiencia_laboral4}}</h3>
+					<div class="subheading mb-3">{{marta.puesto_experiencia_laboral4}}</div>
+					<ul>
+						<li>{{marta.tareas_experiencia_laboral4_1}}</li>
+						<li>{{marta.tareas_experiencia_laboral4_2}}</li>
+					</ul>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_experiencia_laboral4}}</span>
+				</div>
 			</div>
 		</div>
 	</section>
-	<!-- Interests-->
+
+	<hr class="m-0" />
+
+	<!-- Certifications -->
 	<section class="resume-section" id="certificaciones">
-    <div class="resume-section-content">
-      <h2 class="mb-5">CERTIFICACIONES</h2>
+		<div class="resume-section-content">
+			<h2 class="mb-5">{{secciones.certificaciones}}</h2>
 
-      <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-        <div class="flex-grow-1">
-          <h3 class="mb-0">FUNDAMENTOS DE PYTHON 1</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>30 horas</div>
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.nombre_certificaciones1}}</h3>
+					<div class="subheading mb-3">{{marta.empresa_certificaciones1}}</div>
+					<div>{{marta.horas_certificaciones1}}</div>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_certificaciones1}}</span>
+				</div>
+			</div>
 
-        </div>
-        <div class="flex-shrink-0"><span class="text-primary">2026</span></div>
-      </div>
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.nombre_certificaciones2}}</h3>
+					<div class="subheading mb-3">{{marta.empresa_certificaciones2}}</div>
+					<div>{{marta.horas_certificaciones2}}</div>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_certificaciones2}}</span>
+				</div>
+			</div>
 
-      <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-        <div class="flex-grow-1">
-          <h3 class="mb-0">TIPOS DE DATOS, VARIABLES Y E/S BÁSICAS</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>30 horas</div>
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.nombre_certificaciones3}}</h3>
+					<div class="subheading mb-3">{{marta.empresa_certificaciones3}}</div>
+					<div>{{marta.horas_certificaciones3}}</div>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_certificaciones3}}</span>
+				</div>
+			</div>
 
-        </div>
-        <div class="flex-shrink-0"><span class="text-primary"> 2025</span></div>
-      </div>
+			<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.nombre_certificaciones4}}</h3>
+					<div class="subheading mb-3">{{marta.empresa_certificaciones4}}</div>
+					<div>{{marta.horas_certificaciones4}}</div>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_certificaciones4}}</span>
+				</div>
+			</div>
 
-      <div class="d-flex flex-column flex-md-row justify-content-between">
-        <div class="flex-grow-1">
-          <h3 class="mb-0">INTRODUCCIÓN A PYTHON Y LA PROGRAMACIÓN</h3>
-          <div class="subheading mb-3">Cisco</div>
-          <div>30 horas</div>
+			<div class="d-flex flex-column flex-md-row justify-content-between">
+				<div class="flex-grow-1">
+					<h3 class="mb-0">{{marta.nombre_certificaciones5}}</h3>
+					<div class="subheading mb-3">{{marta.empresa_certificaciones5}}</div>
+					<div>{{marta.horas_certificaciones5}}</div>
+				</div>
+				<div class="flex-shrink-0">
+					<span class="text-primary">{{marta.fecha_certificaciones5}}</span>
+				</div>
+			</div>
+		</div>
+	</section>
 
-        </div>
-        <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
-      </div>
-      <br><br>
-      <div class="d-flex flex-column flex-md-row justify-content-between">
-        <div class="flex-grow-1">
-          <h3 class="mb-0">Certificado en Técnico en Redes</h3>
-          <div class="subheading mb-3">Cisco</div>
-		  <div>30 horas</div>
+	<hr class="m-0" />
 
-        </div>
-        <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
-      </div>
-      <br><br>
-      <div class="d-flex flex-column flex-md-row justify-content-between">
-        <div class="flex-grow-1">
-          <h3 class="mb-0">
-			IT SKILLS - MAD - LINUX UNHATCHED
-			</h3>
-          <div class="subheading mb-3">Cisco</div>
-		  <div>20 horas</div>
-
-        </div>
-        <div class="flex-shrink-0"><span class="text-primary">2025</span></div>
-      </div>
-    </div>
-  </section>
-
-	<!-- Skills-->
+	<!-- Skills -->
 	<section class="resume-section" id="habilidades">
 		<div class="resume-section-content">
-			<h2 class="mb-5">Habilidades </h2>
-			<div class="subheading mb-3">
+			<h2 class="mb-5">{{secciones.habilidades}}</h2>
+			<div class="flex-grow-1">
 				<ul>
-					<li>
-						Trabajo en equipo<br>
-					</li>
-					<li>
-						Creatividad
-					</li>
-					<li>
-						Comunicación eficaz con los usuarios
-					</li>
-					<li>
-						Flexibilidad
-					</li>
+					<li>{{marta.nombre_habilidad1}}</li>
+					<li>{{marta.nombre_habilidad2}}</li>
+					<li>{{marta.nombre_habilidad3}}</li>
+					<li>{{marta.nombre_habilidad4}}</li>
 				</ul>
 			</div>
+		</div>
+	</section>
+
+	<hr class="m-0" />
+
+	<!-- Languages -->
+	<section class="resume-section" id="idiomas">
+		<div class="resume-section-content">
+			<h2 class="mb-5">{{secciones.idiomas}}</h2>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.nombre_idioma1}}</h3>
+				<div class="subheading mb-3">{{marta.nivel_idioma1}}</div>
+			</div>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.nombre_idioma2}}</h3>
+				<div class="subheading mb-3">{{marta.nivel_idioma2}}</div>
+			</div>
+		</div>
+	</section>
+
+	<hr class="m-0" />
+
+	<!-- Tools -->
+	<section class="resume-section" id="herramientas">
+		<div class="resume-section-content">
+			<h2 class="mb-5">{{secciones.herramientasTech}}</h2>
+
+			<h3 class="mb-0">{{marta.lenguaje_herramienta_tecnologica}}</h3>
+
 			<ul class="list-inline dev-icons">
 				<li class="list-inline-item"><i class="fab fa-html5"></i></li>
 				<li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
@@ -187,101 +257,120 @@
 				<li class="list-inline-item"><i class="fab fa-node-js"></i></li>
 				<li class="list-inline-item"><i class="fab fa-wordpress"></i></li>
 			</ul>
-		</div>
-	</section>
-	<hr class="m-0" />
-	<!-- Awards-->
-	<section class="resume-section" id="idiomas">
-		<div class="resume-section-content">
-			<h2 class="mb-5">Idiomas</h2>
-			<div class="flex-grow-1">
-				<h3 class="mb-0">Español</h3>
-				<div class="subheading mb-3">Lengua materna</div>
-			</div>
 
 			<div class="flex-grow-1">
-				<h3 class="mb-0">Inglés</h3>
-				<div class="subheading mb-3">Nivel intermedio</div>
+				<h3 class="mb-0">{{marta.categoria_lenguaje_back_front}}</h3>
+				<p>{{marta.lenguajes1}}</p>
 			</div>
-	</section>
+			<br>
 
-	<hr class="m-0" />
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_lenguaje_frameworks}}</h3>
+				<p>{{marta.lenguajes2}}</p>
+			</div>
+			<br>
 
-	<section class="resume-section" id="herramientas">
-		<div class="resume-section-content">
-			<h2 class="mb-5">Herramientas</h2>
-			<ul class="fa-ul mb-0">
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					HTML
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					CSS
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					VisualCode
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					VisualBox
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					OBS Studio y Openshot
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					Clonezilla
-				</li>
-				<li>
-					<span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-					Instalador y reparadora de equipos informaticos
-				</li>
-			</ul>
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_lenguaje_bbdd}}</h3>
+				<p>{{marta.lenguaje_bbdd}}</p>
+			</div>
+			<br>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_herramienta_redes}}</h3>
+				<p>{{marta.funciones1}}</p>
+			</div>
+			<br>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_herramienta_admin_sistem}}</h3>
+				<p>{{marta.funciones2}}</p>
+			</div>
+			<br>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_herramienta_entornos}}</h3>
+				<p>{{marta.entornos}}</p>
+			</div>
+			<br>
+
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.categoria_herramienta_disenio}}</h3>
+				<p>{{marta.entorno_diseño}}</p>
+			</div>
 		</div>
 	</section>
+
 	<hr class="m-0" />
 
+	<!-- Projects -->
 	<section class="resume-section" id="proyectos">
 		<div class="resume-section-content">
-			<h2 class="mb-5">PROYECTOS</h2>
+			<h2 class="mb-5">{{secciones.proyectos}}</h2>
+
+			<!-- Portfolio -->
 			<div class="flex-grow-1">
-				<h3 class="mb-0">Porfolio</h3>
-				<p style="text-align: justify;">• Simulación de un equipo freelance con una web completa que muestra sus
-					servicios y proyectos y guarda la información en una base de datos.
-					<br><br>
-					• Usa Node.js, MySQL/MariaDB y express-handlebars. Destaca la autonomía, el trabajo en equipo y
-					convertir las necesidades del cliente en soluciones web.
+				<h3 class="mb-0">{{marta.titulo_porfolio}}</h3>
+
+				<ul class="list-inline dev-icons">
+					<li class="list-inline-item"><i class="fab fa-html5"></i></li>
+					<li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
+					<li class="list-inline-item"><i class="fab fa-js-square"></i></li>
+					<li class="list-inline-item"><i class="fab fa-node-js"></i></li>
+				</ul>
+
+				<p style="text-align: justify;">
+					{{marta.descripcion_porfolio}}
 				</p>
+
+				<ul>
+					<li><strong>{{marta.titulo_funcion1_porfolio}}</strong> {{marta.funcion1_porfolio}}</li>
+					<br>
+					<li><strong>{{marta.titulo_funcion2_porfolio}}</strong> {{marta.funcion2_porfolio}}</li>
+					<br>
+					<li><strong>{{marta.titulo_funcion3_porfolio}}</strong> {{marta.funcion3_porfolio}}</li>
+				</ul>
 			</div>
-			<br><br>
-			<div class="flex-grow-1">
-				<h3 class="mb-0">Juego 4 en raya</h3>
-				<p>
-					• Juego del 4 en Raya desarrollado en grupo con Java, en el que dos jugadores se enfrentan por
-					turnos en un tablero de 6x7. Antes de empezar, cada uno puede elegir su ficha, y durante la partida
-					tiene la posibilidad de consultar las reglas del juego.
-					<br><br>
-					• Además, la aplicación guarda el progreso de las partidas y el ranking de los jugadores en una base
-					de datos, lo que permite retomar el juego y comparar resultados entre participantes.
-				</p>
-			</div>
-			<br><br>
-			<div class="flex-grow-1">
-				<h3 class="mb-0">Trivial</h3>
-				<p>• Trivial web desarrollado en equipo con HTML, CSS y JavaScript, en el que el usuario elige entre
-					seis categorías temáticas, como Geografía, Historia o Arte, para responder preguntas y sumar puntos
-					hasta llegar a 100.
-					<br><br>
-					• Incluye un tablero de inicio con fichas de colores por categoría y preguntas cargadas
-					dinámicamente desde una API externa, con las opciones de respuesta mezcladas al azar. El marcador se
-					guarda en el navegador y hay un botón para reiniciar la partida.
-				</p>
-			</div>
+
 			<br><br>
 
+			<!-- Four in a row -->
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.titulo_juego_cuatro}}</h3>
+
+				<ul class="list-inline dev-icons">
+					<li class="list-inline-item"><i class="fa-brands fa-java"></i></li>
+				</ul>
+
+				<p>{{marta.descripcion_juego_cuatro}}</p>
+
+				<ul>
+					<li><strong>{{marta.titulo_funcion1_juego_cuatro}}</strong> {{marta.funcion1_juego_cuatro}}</li>
+					<br>
+					<li><strong>{{marta.titulo_funcion2_juego_cuatro}}</strong> {{marta.funcion2_juego_cuatro}}</li>
+					<br>
+					<li><strong>{{marta.titulo_funcion3_juego_cuatro}}</strong> {{marta.funcion3_juego_cuatro}}</li>
+				</ul>
+			</div>
+			<br><br>
+			<!-- Trivial -->
+			<div class="flex-grow-1">
+				<h3 class="mb-0">{{marta.titulo_trivial}}</h3>
+
+				<ul class="list-inline dev-icons">
+					<li class="list-inline-item"><i class="fab fa-html5"></i></li>
+					<li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
+					<li class="list-inline-item"><i class="fab fa-js-square"></i></li>
+				</ul>
+
+				<p>{{marta.descripcion_trivial}}</p>
+
+				<ul>
+					<li><strong>{{marta.titulo_funcion1_trivial}}</strong> {{marta.funcion1_trivial}}</li>
+					<br>
+					<li><strong>{{marta.titulo_funcion2_trivial}}</strong> {{marta.funcion2_trivial}}</li>
+				</ul>
+			</div>
 		</div>
 	</section>
 </div>
