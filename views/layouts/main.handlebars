@@ -23,6 +23,10 @@
             width: 100%;
             color: white;
             padding: 70px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
         }
 
         h1 {
@@ -30,6 +34,7 @@
             text-transform: uppercase;
             letter-spacing: 2px;
             transition: 0.2s;
+
         }
 
         h1:hover {
@@ -116,13 +121,17 @@
         p{
             text-align: justify;
         }
+        #logo{
+            width: 200px;
+        }
     </style>
 </head>
 
 <body>
     <header>
-        <img src="" alt="logo">
+      
         <h1>Triple M Studio</h1>
+          <img id="logo" src="/img/logo-sin.png" alt="logo">
     </header>
 
     {{{body}}}
